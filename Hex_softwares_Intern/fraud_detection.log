@@ -1,0 +1,38 @@
+2025-08-06 23:36:06,242 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-08-06 23:36:06,256 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-08-06 23:36:07,145 - INFO - 
+XGBoost Report:
+              precision    recall  f1-score   support
+
+           0       0.96      0.99      0.97      4483
+           1       0.51      0.15      0.23       244
+
+    accuracy                           0.95      4727
+   macro avg       0.73      0.57      0.60      4727
+weighted avg       0.93      0.95      0.94      4727
+
+2025-08-06 23:36:07,146 - INFO - XGBoost ROC-AUC Score: 0.7138
+2025-08-06 23:36:12,135 - INFO - 
+RandomForest Report:
+              precision    recall  f1-score   support
+
+           0       0.96      0.96      0.96      4483
+           1       0.25      0.23      0.24       244
+
+    accuracy                           0.93      4727
+   macro avg       0.61      0.59      0.60      4727
+weighted avg       0.92      0.93      0.92      4727
+
+2025-08-06 23:36:12,136 - INFO - RandomForest ROC-AUC Score: 0.7088
+2025-08-06 23:36:12,441 - INFO - 
+LightGBM Report:
+              precision    recall  f1-score   support
+
+           0       0.96      1.00      0.98      4483
+           1       0.65      0.14      0.23       244
+
+    accuracy                           0.95      4727
+   macro avg       0.80      0.57      0.60      4727
+weighted avg       0.94      0.95      0.94      4727
+
+2025-08-06 23:36:12,441 - INFO - LightGBM ROC-AUC Score: 0.7456
